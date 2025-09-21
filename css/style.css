@@ -1,0 +1,199 @@
+* {
+  margin: 0;
+  padding: 0%;
+  box-sizing: border-box;
+}
+nav {
+  background: white;
+  height: 65px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  position: fixed;
+  top: 0;
+  z-index: 1;
+}
+
+.menu a { 
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 30px;
+  font-family: cursive;
+  margin: 30px;
+  color: #fa3575;
+}
+.menu a:hover {
+  background: yellow;
+}
+.menu button {
+  width: 142px;
+  height: 38px;
+  background: #eb2c66;
+  border: none;
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+  border-radius: 18px;
+}
+.banner {
+  /* background:rgb(100, 100, 100); */
+  /* background: rgba(184, 170, 170, 0.5); */
+  /* background: linear-gradient(to right,red,black); */
+  background: url(/image/about-foodpanda-1920x539.jpeg);
+  background-position: center;
+  color: white;
+  width: 100%;
+  height: 450px;
+}
+.banner {
+  text-align: center;
+  font-size: 80px;
+  font-family: cursive;
+  padding-top: 140px;
+}
+.banner h2 {
+  text-align: center;
+  font-size: 60px;
+  font-family: cursive;
+  background: yellow;
+  margin: auto;
+  width: 40%;
+  position: relative;
+  top: 150px;
+}
+.news {
+  background: #fb006b;
+  width: 100%;
+  height: 50px;
+  color: white;
+}
+.news marquee {
+  font-size: 23px;
+  line-height: 50px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.about {
+  background: #c9c3c6;
+  padding: 140px 200px;
+  text-align: center;
+}
+.about h2 {
+  font-size: 25px;
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  margin-bottom: 6px;
+}
+.about p {
+  line-height: 29px;
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  margin-bottom: 6px;
+}
+.about button {
+  width: 142px;
+  height: 38px;
+  background: #eb2c66;
+  border: none;
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+  border-radius: 18px;
+  margin-right: 100;
+}
+.about button:hover{
+  background: linear-gradient(to right,yellow,blue);
+}
+.Press {
+  background: linear-gradient(rgba(0, 0, 0, 0.5)),
+    url(/image/about-foodpanda-1920x539.jpeg);
+  padding: 140px 200px;
+  text-align: center;
+  color: white;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.Press h2 {
+  font-size: 25px;
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  margin-bottom: 6px;
+}
+.Press p {
+  line-height: 29px;
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  margin-bottom: 6px;
+}
+.Press button {
+  width: 142px;
+  height: 38px;
+  background: #eb2c66;
+  border: none;
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+  border-radius: 18px;
+}
+.Team {
+  padding: 140px 200px;
+  text-align: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.5)), url(/image/fp-home.jpg);
+  color: white;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.Team h2 {
+  font-size: 25px;
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  margin-bottom: 6px;
+}
+.Team p {
+  line-height: 29px;
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  margin-bottom: 6px;
+}
+.Team button {
+  width: 142px;
+  height: 38px;
+  background: #eb2c66;
+  border: none;
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+  border-radius: 18px;
+}
+.contact {
+  background: #fb006b;
+  padding: 140px 200px;
+  text-align: center;
+  color: white;
+}
+.contact h2 {
+  font-size: 25px;
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  margin-bottom: 6px;
+}
+.contact p {
+  line-height: 29px;
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  margin-bottom: 6px;
+}
+.contact button {
+  width: 142px;
+  height: 38px;
+  background: #eb2c66;
+  border: none;
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+  border-radius: 18px;
+}
